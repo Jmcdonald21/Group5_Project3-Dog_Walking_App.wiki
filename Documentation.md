@@ -5,9 +5,9 @@ All documentation for code (commenting, etc.) is done completely within the code
 ## Final Scrum Board:
 ![SCRUMboardfinal](https://user-images.githubusercontent.com/57681338/166491759-2a32781d-c67a-456c-a222-4bd18ab7c636.JPG)
 ## Velocity Chart
-(Chart goes here)
+![Velocity Chart](https://github.com/Jmcdonald21/Group5_Project3-Dog_Walking_App/blob/master/velocity.png)
 ## Burndown Chart
-(Chart goes here)
+![Burndown Chart](https://github.com/Jmcdonald21/Group5_Project3-Dog_Walking_App/blob/master/burndownFixed.png)
 
 # Communications
 ## Code Standup Meeting and Code Review Session:
