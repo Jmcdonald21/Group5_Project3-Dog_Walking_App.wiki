@@ -1,1 +1,1 @@
-![UML](https://github.com/Jmcdonald21/Group5_Project3-Dog_Walking_App/blob/master/UML.png)
+![UML](https://github.com/Jmcdonald21/Group5_Project3-Dog_Walking_App/blob/master/UML(1).png)
